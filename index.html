@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Trabalho avaliativo</title>
+    <script defer src="scripts.js"></script>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <h1>CADASTRAR PRODUTOS</h1>
+    <form>
+        <label for="tema">Tema Visual:</label>
+        <select id="tema" onchange="mudarTema()">
+            <option value="claro">Claro</option>
+            <option value="escuro">Escuro</option>
+            <option value="azul">Azul</option>
+        </select>
+    </form>
+
+
+    <div class="form-box">
+        <h3>Adicionar Produto</h3>
+
+        <label>Nome do Produto</label>
+        <input type="text" id="nome">
+
+        <label>Preço</label>
+        <input type="text" id="preco">
+
+        <label>Categoria</label>
+        <input type="text" id="categoria">
+
+        <button onclick="addProduto()">Adicionar</button>
+    </div>
+
+    <div>
+        <h3>Produtos Adicionados</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Produto</th>
+                    <th>Preço</th>
+                    <th>Categoria</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody id="listaProdutos"></tbody>
+        </table>
+    </div>
+
+</body>
+
+</html>
